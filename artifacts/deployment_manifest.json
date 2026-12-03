@@ -89,9 +89,9 @@
   "status": {
     "model_training_completed": true,
     "official_test_evaluation_completed": true,
-    "raw_text_inference_verified": false,
-    "application_tested": false,
-    "public_deployment_verified": false,
+    "raw_text_inference_verified": true,
+    "application_tested": true,
+    "public_deployment_verified": true,
     "public_distribution_license_review_completed": false
   },
   "limitations": [
@@ -99,5 +99,18 @@
     "Machine translation may introduce semantic errors",
     "Matrix language identification has limited minority-class performance",
     "Synthetic NER robustness does not establish natural conversational robustness"
-  ]
+  ],
+  "deployment": {
+    "platform": "Vercel",
+    "plan": "Hobby",
+    "live_url": "https://hinglish-sense.vercel.app/",
+    "runtime": "Python 3.12",
+    "device": "cpu",
+    "model_loading_mode": "sequential",
+    "precision": "float32",
+    "runtime_memory_gb": 2,
+    "model_repository_private": true,
+    "local_api_tests_passed": 17,
+    "local_inference_tests_passed": 10
+  }
 }
