@@ -1,0 +1,31 @@
+# Local environments
+.venv/
+venv/
+.git/
+.vercel/
+__pycache__/
+*.pyc
+
+# Development and documentation
+notebooks/
+tests/
+docs/
+scripts/
+
+# Local model weights
+**/*.safetensors
+**/*.pt
+**/*.pth
+**/*.bin
+**/*.ckpt
+
+# Archives and temporary files
+*.zip
+*.zip.sha256
+*.log
+*.partial
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*

@@ -1,0 +1,103 @@
+{
+  "project": "HinglishSense",
+  "version": "1.0.0",
+  "project_type": "Academic NLP course project",
+  "total_parameters": 578242717,
+  "device": "cpu",
+  "precision": "float32",
+  "linguistic": {
+    "architecture": "SharedMultitaskXLMR",
+    "parameters": 278065949,
+    "weights": "models/linguistic/model.safetensors",
+    "architecture_source": "models/linguistic/architecture.py",
+    "encoder_config": "models/linguistic/encoder_config",
+    "tokenizer": "models/linguistic/tokenizer",
+    "label_mappings": "metadata/label_mappings.json",
+    "inference": {
+      "tasks": [
+        "LID",
+        "MLI",
+        "POS",
+        "NER"
+      ],
+      "token_classification_tasks": [
+        "LID",
+        "POS",
+        "NER"
+      ],
+      "sentence_classification_tasks": [
+        "MLI"
+      ],
+      "num_classes": {
+        "LID": 3,
+        "MLI": 2,
+        "POS": 14,
+        "NER": 10
+      },
+      "max_sequence_length": 512,
+      "token_alignment": "first_subword",
+      "ignore_index": -100,
+      "tokenizer_type": "fast",
+      "ner_scheme": "flat_token_labels",
+      "ner_non_entity_label": "X",
+      "missing_subword_policy": "insert_unknown_token_at_source_position",
+      "recommended_cpu_precision": "float32",
+      "recommended_t4_precision": "float16",
+      "overlength_policy": "requires_explicit_inference_handling",
+      "input_word_segmentation": "to_be_finalized_in_notebook_04"
+    }
+  },
+  "generative": {
+    "architecture": "Shared Multitask mT5",
+    "parameters": 300176768,
+    "model_directory": "models/generative",
+    "task_prefixes": {
+      "MT": "translate to English: ",
+      "TN": "normalize text: "
+    },
+    "max_source_length": 272,
+    "max_target_length": 280,
+    "max_new_tokens": 160,
+    "decoding": {
+      "MT": {
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 3
+      },
+      "TN": {
+        "num_beams": 4,
+        "length_penalty": 1.0,
+        "early_stopping": true,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 3
+      }
+    },
+    "loading_overrides": {}
+  },
+  "application": {
+    "backend": "Flask",
+    "frontend": [
+      "HTML5",
+      "CSS",
+      "JavaScript",
+      "Chart.js"
+    ],
+    "database_required": false,
+    "external_ai_api_required": false,
+    "deployment_budget": "Free only"
+  },
+  "status": {
+    "model_training_completed": true,
+    "official_test_evaluation_completed": true,
+    "raw_text_inference_verified": false,
+    "application_tested": false,
+    "public_deployment_verified": false,
+    "public_distribution_license_review_completed": false
+  },
+  "limitations": [
+    "Roman-script machine translation is unreliable",
+    "Machine translation may introduce semantic errors",
+    "Matrix language identification has limited minority-class performance",
+    "Synthetic NER robustness does not establish natural conversational robustness"
+  ]
+}

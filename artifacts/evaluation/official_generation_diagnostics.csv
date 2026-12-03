@@ -1,0 +1,5 @@
+Experiment,Task,Sentences,EOS Generated,EOS Rate (%),Generation Limit Reached,Limit Reached (%),Empty Predictions,Sentinel Predictions,Average Generated Tokens,Maximum Generated Tokens
+independent_mt5,MT,5000,5000,100.0,0,0.0,0,0,24.9084,126
+independent_mt5,TN,5000,5000,100.0,0,0.0,0,0,33.4484,76
+shared_mt5,MT,5000,5000,100.0,0,0.0,0,0,25.3392,144
+shared_mt5,TN,5000,5000,100.0,0,0.0,0,0,33.4102,83

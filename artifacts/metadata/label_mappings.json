@@ -1,0 +1,88 @@
+{
+    "LID": {
+        "label2id": {
+            "en": 0,
+            "hi": 1,
+            "ot": 2
+        },
+        "id2label": {
+            "0": "en",
+            "1": "hi",
+            "2": "ot"
+        },
+        "num_labels": 3
+    },
+    "MLI": {
+        "label2id": {
+            "en": 0,
+            "hi": 1
+        },
+        "id2label": {
+            "0": "en",
+            "1": "hi"
+        },
+        "num_labels": 2
+    },
+    "POS": {
+        "label2id": {
+            "ADJ": 0,
+            "ADP": 1,
+            "ADV": 2,
+            "CONJ": 3,
+            "DET": 4,
+            "NOUN": 5,
+            "NUM": 6,
+            "PART": 7,
+            "PART_NEG": 8,
+            "PRON": 9,
+            "PRON_WH": 10,
+            "PROPN": 11,
+            "VERB": 12,
+            "X": 13
+        },
+        "id2label": {
+            "0": "ADJ",
+            "1": "ADP",
+            "2": "ADV",
+            "3": "CONJ",
+            "4": "DET",
+            "5": "NOUN",
+            "6": "NUM",
+            "7": "PART",
+            "8": "PART_NEG",
+            "9": "PRON",
+            "10": "PRON_WH",
+            "11": "PROPN",
+            "12": "VERB",
+            "13": "X"
+        },
+        "num_labels": 14
+    },
+    "NER": {
+        "label2id": {
+            "DATE": 0,
+            "EMOJI": 1,
+            "GPE": 2,
+            "HASHTAG": 3,
+            "LOCATION": 4,
+            "MENTION": 5,
+            "ORGANISATION": 6,
+            "PERSON": 7,
+            "TIME": 8,
+            "X": 9
+        },
+        "id2label": {
+            "0": "DATE",
+            "1": "EMOJI",
+            "2": "GPE",
+            "3": "HASHTAG",
+            "4": "LOCATION",
+            "5": "MENTION",
+            "6": "ORGANISATION",
+            "7": "PERSON",
+            "8": "TIME",
+            "9": "X"
+        },
+        "num_labels": 10
+    }
+}

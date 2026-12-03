@@ -1,0 +1,4 @@
+Component,Independent Parameters,Shared Parameters,Parameters Eliminated,Reduction (%)
+Linguistic,1110425117,278065949,832359168,74.95860416493083
+Generative,600353536,300176768,300176768,50.0
+Complete Framework,1710778653,578242717,1132535936,66.20002733924692

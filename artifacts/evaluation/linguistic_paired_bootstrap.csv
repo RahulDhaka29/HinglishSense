@@ -1,0 +1,16 @@
+Comparison,Task,Metric,Reference,Candidate,Reference Score (%),Candidate Score (%),Observed Difference (pp),CI Lower (pp),CI Upper (pp),Bootstrap Repetitions,Source Groups,CI Excludes Zero,Interpretation
+Multitask Learning,LID,Macro F1,independent_xlmr,shared_baseline,97.00199819610205,97.1303150154459,0.1283168193438433,-0.004429961153822603,0.26099832594916933,5000,4950,False,Inconclusive difference
+Multitask Learning,MLI,Macro F1,independent_xlmr,shared_baseline,74.7780468119451,76.3093920504039,1.5313452384587922,-4.531343610097653,7.368057278242872,5000,5000,False,Inconclusive difference
+Multitask Learning,POS,Macro F1,independent_xlmr,shared_baseline,89.03889966855859,89.52270786742702,0.4838081988684184,0.1234914219231492,0.8572718302264029,5000,4998,True,Positive improvement
+Multitask Learning,NER,Macro F1,independent_xlmr,shared_baseline,72.1371038682639,83.77424648467515,11.637142616411245,11.000065324214985,12.40140667973359,5000,4994,True,Positive improvement
+Multitask Learning,NER,Entity Token F1,independent_xlmr,shared_baseline,93.04365272722062,93.24384658591735,0.20019385869674,0.018533736426481207,0.3833354062385027,5000,4994,True,Positive improvement
+Final Framework,LID,Macro F1,independent_xlmr,shared_augmented,97.00199819610205,97.29079364839409,0.2887954522920344,0.147539423089032,0.43630550119269135,5000,4950,True,Positive improvement
+Final Framework,MLI,Macro F1,independent_xlmr,shared_augmented,74.7780468119451,78.06942267278434,3.2913758608392296,-2.7639131162093857,9.672512758169004,5000,5000,False,Inconclusive difference
+Final Framework,POS,Macro F1,independent_xlmr,shared_augmented,89.03889966855859,89.21333153536814,0.17443186680955458,-0.18020663698601447,0.5401827105559225,5000,4998,False,Inconclusive difference
+Final Framework,NER,Macro F1,independent_xlmr,shared_augmented,72.1371038682639,83.94719477904306,11.81009091077916,11.16368916143316,12.578610514957214,5000,4994,True,Positive improvement
+Final Framework,NER,Entity Token F1,independent_xlmr,shared_augmented,93.04365272722062,93.4580513527882,0.4143986255675802,0.21484196719883858,0.6087422139689862,5000,4994,True,Positive improvement
+Script Augmentation,LID,Macro F1,continued_training_control,shared_augmented,97.24852035359834,97.29079364839409,0.04227329479574715,-0.020664178801789446,0.10464715501392773,5000,4950,False,Inconclusive difference
+Script Augmentation,MLI,Macro F1,continued_training_control,shared_augmented,78.34404100194902,78.06942267278434,-0.27461832916468865,-2.434113079848491,1.9249804981258893,5000,5000,False,Inconclusive difference
+Script Augmentation,POS,Macro F1,continued_training_control,shared_augmented,89.55257082401634,89.21333153536814,-0.3392392886481965,-0.5984788251929485,-0.09478237771513447,5000,4998,True,Negative difference
+Script Augmentation,NER,Macro F1,continued_training_control,shared_augmented,84.02041761044,83.94719477904306,-0.0732228313969463,-0.22370292710122197,0.0463695610308031,5000,4994,False,Inconclusive difference
+Script Augmentation,NER,Entity Token F1,continued_training_control,shared_augmented,93.52913256720412,93.4580513527882,-0.07108121441591342,-0.17982276625023746,0.04109974945624757,5000,4994,False,Inconclusive difference

@@ -1,39 +1,35 @@
-# Python
+# Local Python environment
+.venv/
+venv/
 __pycache__/
 *.pyc
-.ipynb_checkpoints/
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Large model weights
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Deployment archives
+*.zip
+*.zip.sha256
 
 # Secrets
 .env
 .env.*
 !.env.example
 
-# Datasets
-data/
-datasets/
+# Temporary files
+*.log
+*.partial
+.ipynb_checkpoints/
 
-# Trained models and checkpoints
-models/
-checkpoints/
-outputs/
-*.pt
-*.pth
-*.ckpt
-*.safetensors
-*.h5
-*.pkl
+# Vercel local configuration
+.vercel/
 
-# Logs and cache
-logs/
+# Python test cache
+.pytest_cache/
+
+# Hugging Face download cache
 .cache/
-wandb/
-runs/
-
-# IDE settings
-.vscode/
-.idea/
